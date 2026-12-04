@@ -26,6 +26,11 @@ See the [updated guide for app integrations for Android and iOS](https://signatu
 
 This guide provides a technical reference for integrating MitID with both Android and iOS applications. It assumes that readers are familiar with Android Custom Tabs and App Links as well as iOS’s SFSafariViewController, ASWebAuthenticationSession, and Universal Links.
 
+# MitID App Switch Flow
+
+The diagram below illustrates the MitID app switch flow and the interaction between the native application, the browser and the MitID app.
+![MitID App Switch Flow](images/ENG_appswitchurl-redirecturi_flowdiagram.png)
+
 # Supported Browsers
 
 MitID only supports browsers that hold at least a 2% market share on each platform. Embedded browsers are not supported for MitID flows.
