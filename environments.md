@@ -1,5 +1,5 @@
 ---
-title: Environments
+title: Environments and domains
 layout: home
 nav_order: 7
 ---
