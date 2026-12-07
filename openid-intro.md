@@ -62,7 +62,7 @@ Hybrid Flow: Combining Implicit and Authorization Code flows, here, the ID Token
    - `scope`: Defines the OpenID Connect scopes (e.g., `openid mitid`).
    - **Authorization Endpoint**:  
      The request is sent to the following PP environment authorization endpoint:  
-     `https://pp.netseidbroker.dk/op/connect/authorize`
+     `https://pp.idbroker.eu/op/connect/authorize`
 
 3. **User Authenticates**:  
    The user logs in at the authorization server and approves the client’s access request.
@@ -78,7 +78,7 @@ Hybrid Flow: Combining Implicit and Authorization Code flows, here, the ID Token
    - `client_id` and `client_secret`: For client authentication.
    - **Token Endpoint**:  
      The token exchange is made with the PP environment token endpoint:  
-     `https://pp.netseidbroker.dk/op/connect/token`
+     `https://pp.idbroker.eu/op/connect/token`
 
 6. **Token Response**:  
    The authorization server returns a response containing:
@@ -100,7 +100,7 @@ To get started:
 1. Open this URL in a browser:
 
 ```
-https://pp.netseidbroker.dk/op/connect/authorize?client_id=0a775a87-878c-4b83-abe3-ee29c720c3e7&redirect_uri=https://openidconnect.net/callback&response_type=code&scope=openid mitid
+https://pp.idbroker.eu/op/connect/authorize?client_id=0a775a87-878c-4b83-abe3-ee29c720c3e7&redirect_uri=https://openidconnect.net/callback&response_type=code&scope=openid mitid
 ```
 
 2. Log in using a MitID test user. Instructions for creating a test user are provided on the login screen.
@@ -130,7 +130,7 @@ See [Duende docs on signed requests](https://docs.duendesoftware.com/identityser
 
 Par request:
 ```
-curl --location 'https://pp.netseidbroker.dk/op/connect/par' \
+curl --location 'https://pp.idbroker.eu/op/connect/par' \
 --header 'Content-Type: application/x-www-form-urlencoded' \
 --data-urlencode 'redirect_uri=https://oidcdebugger.com/debug' \
 --data-urlencode 'client_id=12345678' \
@@ -149,7 +149,7 @@ Example response:
 
 Use this to contruct request as follows:
 ```
-https://pp.netseidbroker.dk/op/connect/authorize?client_id=12345678&request_uri=urn:ietf:params:oauth:request_uri:DCF10077737C5062B6830071138DEA277D0DC611407E5394F46DC5B84EAB6E64
+https://pp.idbroker.eu/op/connect/authorize?client_id=12345678&request_uri=urn:ietf:params:oauth:request_uri:DCF10077737C5062B6830071138DEA277D0DC611407E5394F46DC5B84EAB6E64
 ```
 This way, the only parameters for the OIDC request sent through the end-user browser is the request_uri parameter with the returned request_uri URN parameter and the client_id.
 
@@ -185,7 +185,7 @@ A private key JWT is prepared and signed with the following format
   "nbf": 1619296461,
   "exp": 1619296581,
   "iss": "bcc7595b-2ed0-445d-a507-42ca21382877",
-  "aud": "https://pp.netseidbroker.dk/op"
+  "aud": "https://pp.idbroker.eu/op"
 }
 ```
 
