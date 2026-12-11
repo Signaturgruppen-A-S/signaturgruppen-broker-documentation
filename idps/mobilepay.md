@@ -177,7 +177,9 @@ When setup. Click the "For developers" in the bottom left corner, then select te
 
 <img width="2066" height="1137" alt="mobilepay_portal_setup_udviklere" src="https://github.com/user-attachments/assets/1a4de078-0d28-4fa5-afbf-0040e6f64554" />
 
-Next, setup the following redirect URIs:
+
+Next, configure the redirect URI that corresponds to the Broker domain used in your existing OpenID Connect integration:
+**Make sure to use the same Broker domain throughout your integration.**
 
 ```
 https://pp.netseidbroker.dk/op/signin-oidc-dynamic-mobilepay
